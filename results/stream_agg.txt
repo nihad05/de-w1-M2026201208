@@ -1,0 +1,32 @@
+category     store                     total
+avto         Bakı, Nərimanov      1356692.31
+avto         Gəncə                1336027.51
+avto         Sumqayıt             1324560.95
+avto         Şəki                 1350591.25
+elektronika  Bakı, Nərimanov      1303354.94
+elektronika  Gəncə                1323942.41
+elektronika  Sumqayıt             1333161.66
+elektronika  Şəki                 1332857.35
+kosmetika    Bakı, Nərimanov      1331286.30
+kosmetika    Gəncə                1318473.19
+kosmetika    Sumqayıt             1344956.28
+kosmetika    Şəki                 1349798.93
+mebel        Bakı, Nərimanov      1335457.76
+mebel        Gəncə                1339151.50
+mebel        Sumqayıt             1335742.12
+mebel        Şəki                 1321014.75
+oyuncaq      Bakı, Nərimanov      1337741.93
+oyuncaq      Gəncə                1323653.63
+oyuncaq      Sumqayıt             1342173.03
+oyuncaq      Şəki                 1318990.39
+ərzaq        Bakı, Nərimanov      1333936.59
+ərzaq        Gəncə                1314976.59
+ərzaq        Sumqayıt             1350737.12
+ərzaq        Şəki                 1342304.05
+CƏMİ                             32001582.54
+
+Ədədə birbaşa çevrilməyən sətir: 2959
+Bu sətirlərin məbləği: 95503.01 (0.2984% cəmdən)
+Nümunələr (id, amount): [('232', '203,67'), ('309', '5,68'), ('583', '4,69'), ('1082', '10,44'), ('1857', '83,04')]
+Müddət: 3.26 s
+tracemalloc pik yaddaş: 76.1 KiB
